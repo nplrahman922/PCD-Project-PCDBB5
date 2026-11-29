@@ -1,0 +1,54 @@
+{
+  "type": "FeatureCollection",
+  "name": "AOI_Karhutla_Kalsel_2026",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "AOI Karhutla Daha Barat - Candi Laras Utara, Kalimantan Selatan",
+        "provinsi": "Kalimantan Selatan",
+        "wilayah_administratif": "Kec. Daha Barat (Kab. Hulu Sungai Selatan) / perbatasan Kec. Candi Laras Utara (Kab. Tapin)",
+        "width_km_utm50s": 19.851,
+        "height_km_utm50s": 20.022,
+        "area_km2_utm50s": 397.44,
+        "area_ha_utm50s": 39744.4,
+        "source_crs": "EPSG:3857",
+        "target_crs": "EPSG:32750",
+        "attribution": "Contains modified Copernicus Sentinel data 2026"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              114.896908,
+              -2.831088
+            ],
+            [
+              115.075092,
+              -2.831088
+            ],
+            [
+              115.075092,
+              -2.650364
+            ],
+            [
+              114.896908,
+              -2.650364
+            ],
+            [
+              114.896908,
+              -2.831088
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

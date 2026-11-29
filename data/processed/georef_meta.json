@@ -1,0 +1,23 @@
+{
+  "crs": "EPSG:32750",
+  "resolution_m": 10.0,
+  "pixel_area_ha": 0.01,
+  "height": 2003,
+  "width": 1986,
+  "transform": [
+    10.0,
+    0.0,
+    266174.5329374276,
+    0.0,
+    -10.0,
+    9706886.768645974
+  ],
+  "bounds_utm50s": [
+    266174.5329374276,
+    9686856.768645974,
+    286034.5329374276,
+    9706886.768645974
+  ],
+  "attribution": "Contains modified Copernicus Sentinel data 2026",
+  "random_seed": 42
+}

@@ -1,0 +1,19 @@
+# Large raw satellite imagery & archives (store in Google Drive, link in README)
+*.zip
+*.pdf
+data/raw/
+data/processed/*.tif
+data/processed/*.tiff
+data/processed/*.npz
+
+# Keep AOI GeoJSON & metadata CSV tracked in Git
+!data/aoi.geojson
+!data/scene_metadata.csv
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
