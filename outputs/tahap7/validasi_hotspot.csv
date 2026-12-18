@@ -1,0 +1,3 @@
+Metode,Total_Hotspot_AOI,Tepat_Di_Bercak_Persen,Radius_375m_Persen,Radius_500m_Persen,Median_Jarak_m
+Metode 1 (Otsu 0.252),1604,71.07,99.06,99.19,0.0
+Metode 2 (USGS 0.270),1604,69.26,98.88,99.13,0.0

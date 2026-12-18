@@ -1,0 +1,3 @@
+Dataset,Ada,Valid,Ringkasan
+Baseline (baseline_points.csv),False,False,File tidak ditemukan
+Hotspot (hotspot_firms.csv),True,True,"N=1604 | DalamAOI=1604 | Dup=0 | Tgl=2026-08-23..2026-10-01 | Sat={'N21': 726, 'N': 472, 'N20': 406} | Conf={'n': 1378, 'l': 184, 'h': 42}"

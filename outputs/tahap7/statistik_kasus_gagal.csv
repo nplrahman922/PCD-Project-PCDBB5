@@ -1,0 +1,3 @@
+Kasus,Window_Row,Window_Col,Mean_dNBR_Valid,Luas_Otsu_ha,Luas_USGS_ha,Persen_Masked
+Kasus 1: False Positive (Otsu),0:250,1736:1986,-0.0071,62.39,60.02,4.85
+Kasus 2: False Negative (USGS),15:265,206:456,0.5562,497.39,492.78,0.0

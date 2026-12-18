@@ -1,0 +1,151 @@
+id,lon,lat,label,confidence,reference_source,notes,row_px,col_px
+1,114.905398,-2.653839,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,41,94
+2,114.92669,-2.662826,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,140,331
+3,114.943235,-2.661678,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,127,515
+4,114.962121,-2.658003,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,86,725
+5,114.983699,-2.657948,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,85,965
+6,114.999245,-2.662947,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,140,1138
+7,115.005912,-2.654006,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,41,1212
+8,115.03737,-2.661109,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,119,1562
+9,115.055181,-2.655351,1,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Tepi bercak terbakar,55,1760
+10,115.071727,-2.654111,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,41,1944
+11,114.907168,-2.670659,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,227,114
+12,114.931253,-2.675943,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,285,382
+13,114.945373,-2.673165,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,254,539
+14,114.96785,-2.673473,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,257,789
+15,114.973515,-2.673031,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,252,852
+16,114.989427,-2.673871,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,261,1029
+17,115.015866,-2.670659,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,225,1323
+18,115.025403,-2.666154,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,175,1429
+19,115.040046,-2.674043,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,262,1592
+20,115.061632,-2.670009,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,217,1832
+21,114.908946,-2.682053,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,353,134
+22,114.931246,-2.680554,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,336,382
+23,114.943656,-2.678406,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,312,520
+24,114.960994,-2.687114,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Terbakar antara 22 Agu dan 01 Sep (diperbarui dari 0 pada 01 Sep),408,713
+25,114.983025,-2.685433,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Jalan/kanal dan vegetasi hijau utuh (diperbarui dari 1),389,958
+26,114.987163,-2.683903,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,372,1004
+27,115.019176,-2.681062,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,340,1360
+28,115.024921,-2.686678,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,402,1424
+29,115.053069,-2.683649,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Badan air / sungai,368,1737
+30,115.06521,-2.681769,1,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Tepi bercak terbakar,347,1872
+31,114.909197,-2.693174,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,476,137
+32,114.926194,-2.690582,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,447,326
+33,114.951011,-2.688996,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,429,602
+34,114.95307,-2.694515,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Lahan terbuka terang permanen,490,625
+35,114.97617,-2.698442,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,533,882
+36,114.991201,-2.688792,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,426,1049
+37,115.014473,-2.698143,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Tepi sungai / vegetasi utuh,529,1308
+38,115.030927,-2.697809,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,525,1491
+39,115.038041,-2.691129,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,451,1570
+40,115.068697,-2.693981,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,482,1911
+41,114.904957,-2.701575,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,569,90
+42,114.930569,-2.708491,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,645,375
+43,114.94046,-2.707875,0,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Lahan terbuka/panen kering,638,485
+44,114.964113,-2.703846,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,593,748
+45,114.981022,-2.700529,1,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Tepi bekas terbakar,556,936
+46,114.989905,-2.711123,1,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Bercak gelap melingkar pada PostRGB,673,1035
+47,115.012034,-2.705011,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Sungai dan permukiman,605,1281
+48,115.024343,-2.710275,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,663,1418
+49,115.046646,-2.708142,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,639,1666
+50,115.056085,-2.709061,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,649,1771
+51,114.913107,-2.720214,0,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Lahan pertanian/panen kering,775,181
+52,114.922019,-2.713629,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,702,280
+53,114.939458,-2.715648,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,724,474
+54,114.963102,-2.716864,0,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Vegetasi/tepi petak,737,737
+55,114.978926,-2.717162,1,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Perubahan SWIR hijau ke magenta,740,913
+56,114.997637,-2.711949,1,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Tepi area terbakar,682,1121
+57,115.007877,-2.718024,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Permukiman dan sungai,749,1235
+58,115.021731,-2.713345,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,697,1389
+59,115.049054,-2.720262,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,773,1693
+60,115.069106,-2.719571,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,765,1916
+61,114.899597,-2.733842,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,926,31
+62,114.918032,-2.731795,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Lahan terbuka terang permanen,903,236
+63,114.939258,-2.727402,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,854,472
+64,114.96541,-2.734408,1,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Bekas bakar di sekitar titik api aktif,931,763
+65,114.980617,-2.727924,0,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Vegetasi hijau di tepi bercak,859,932
+66,114.986642,-2.72703,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,849,999
+67,115.019809,-2.733776,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,923,1368
+68,115.034296,-2.727562,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,854,1529
+69,115.052644,-2.724156,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,816,1733
+70,115.065225,-2.728787,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,867,1873
+71,114.907042,-2.744072,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1039,114
+72,114.927643,-2.736965,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,960,343
+73,114.937168,-2.740237,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Lahan terbuka/jalan tidak berubah,996,449
+74,114.966756,-2.736309,1,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Petak gambut terbakar dekat titik api,952,778
+75,114.972859,-2.74292,0,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Petak pertanian/panen terang,1025,846
+76,115.000557,-2.740435,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,997,1154
+77,115.019352,-2.738749,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,978,1363
+78,115.022141,-2.737397,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,963,1394
+79,115.044614,-2.741593,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1009,1644
+80,115.056571,-2.742879,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1023,1777
+81,114.904591,-2.757448,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Lahan terbuka tidak berubah,1187,87
+82,114.928877,-2.751524,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Dekat titik api aktif,1121,357
+83,114.947135,-2.747849,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Sungai,1080,560
+84,114.951706,-2.756355,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1174,611
+85,114.97284,-2.75395,0,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Vegetasi hijau dekat tepi bercak,1147,846
+86,114.991811,-2.754796,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Lahan terbuka permanen,1156,1057
+87,115.012683,-2.747779,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1078,1289
+88,115.025717,-2.750333,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1106,1434
+89,115.038836,-2.755689,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1165,1580
+90,115.061494,-2.75645,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1173,1832
+91,114.909436,-2.763243,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Lahan kering tidak berubah,1251,141
+92,114.930198,-2.767619,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Lahan terbuka terang permanen,1299,372
+93,114.946741,-2.768281,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Bekas bakar dari titik api 22 Agu,1306,556
+94,114.95772,-2.762785,0,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Vegetasi hijau di antara bercak,1245,678
+95,114.981717,-2.768794,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1311,945
+96,114.994317,-2.761672,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Lahan terbuka terang permanen,1232,1085
+97,115.005737,-2.761149,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1226,1212
+98,115.033153,-2.766349,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1283,1517
+99,115.051408,-2.765837,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1277,1720
+100,115.058161,-2.760061,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1213,1795
+101,114.90671,-2.779603,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Lahan terbuka dengan kabut tipis,1432,111
+102,114.927942,-2.772226,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Petak sawah/pertanian,1350,347
+103,114.936291,-2.779384,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Petak sawah/pertanian,1429,440
+104,114.967418,-2.770035,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1325,786
+105,114.982328,-2.779283,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Batas kebun/lahan terbuka tidak berubah,1427,952
+106,114.994827,-2.779214,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Kanal/kebun tidak berubah,1426,1091
+107,115.014789,-2.779157,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Lahan terbuka terang permanen,1425,1313
+108,115.033854,-2.777833,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1410,1525
+109,115.052291,-2.775603,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1385,1730
+110,115.071979,-2.778348,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1415,1949
+111,114.905891,-2.784754,0,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Lahan kering tertutup kabut tipis,1489,102
+112,114.925212,-2.790756,0,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Tertutup awan tipis tidak termasking SCL,1555,317
+113,114.944998,-2.787898,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1523,537
+114,114.964691,-2.787118,1,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Penggelapan gambut/terbakar sedang,1514,756
+115,114.976291,-2.786596,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Lahan terbuka terang permanen,1508,885
+116,115.000927,-2.787994,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Lahan terbuka terang permanen,1523,1159
+117,115.017841,-2.782146,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Lahan terbuka terang permanen,1458,1347
+118,115.023594,-2.783422,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Lahan terbuka terang permanen,1472,1411
+119,115.053715,-2.784648,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1485,1746
+120,115.070623,-2.783138,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1468,1934
+121,114.91396,-2.79824,0,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Tertutup kabut/awan tipis tidak termasking SCL,1638,192
+122,114.928431,-2.801069,0,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Tertutup awan tebal tidak termasking SCL,1669,353
+123,114.945964,-2.80128,0,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Tertutup awan tidak termasking SCL,1671,548
+124,114.964581,-2.798872,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1644,755
+125,114.984265,-2.803698,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Lahan terbuka terang permanen,1697,974
+126,115.002345,-2.800022,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1656,1175
+127,115.00694,-2.794424,1,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Tepi bercak terbakar dan lahan terbuka,1594,1226
+128,115.033633,-2.802426,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1682,1523
+129,115.039931,-2.800267,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1658,1593
+130,115.070414,-2.800951,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1665,1932
+131,114.902067,-2.81169,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1787,60
+132,114.916993,-2.811807,0,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Vegetasi dekat sungai dan api aktif,1788,226
+133,114.947305,-2.806075,0,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Tertutup awan/asap tipis tidak termasking SCL,1724,563
+134,114.963841,-2.810805,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Vegetasi hijau di utara tepi awan,1776,747
+135,114.974445,-2.81444,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Lahan terbuka terang permanen,1816,865
+136,114.987404,-2.808315,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Lahan terbuka permanen,1748,1009
+137,115.013207,-2.811072,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1778,1296
+138,115.020679,-2.805569,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1717,1379
+139,115.04747,-2.809231,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1757,1677
+140,115.060057,-2.810247,0,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Vegetasi/lahan di barat bercak,1768,1817
+141,114.911209,-2.828251,0,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Lahan pertanian/panen kering,1970,162
+142,114.932086,-2.819248,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Vegetasi hijau dengan kabut tipis,1870,394
+143,114.950607,-2.820004,0,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Awan di tepi masker SCL,1878,600
+144,114.953029,-2.823715,0,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Tepi awan/masker SCL,1919,627
+145,114.982424,-2.828469,1,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Bekas terbakar dekat kepulan asap dan api aktif,1971,954
+146,115.001849,-2.827417,0,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1959,1170
+147,115.011667,-2.817398,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1848,1279
+148,115.029648,-2.819418,1,sedang,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),Transisi hijau ke cokelat/merah muda,1870,1479
+149,115.051128,-2.826688,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1950,1718
+150,115.06643,-2.817581,1,tinggi,Interpretasi visual citra Sentinel-2 RGB & SWIR (2026-08-22 vs 2026-10-01),,1849,1888

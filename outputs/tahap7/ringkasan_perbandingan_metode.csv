@@ -1,0 +1,6 @@
+Kategori,Piksel,Luas_ha,Persen_AOI_Valid
+Metode 1 (Otsu >= 0.252),1306526,13065.26,33.23
+Metode 2 (USGS >= 0.270),1236109,12361.09,31.44
+Irisan (Kedua Metode),1236109,12361.09,31.44
+Hanya Metode 1 (Otsu),70417,704.17,1.79
+Hanya Metode 2 (USGS),0,0.0,0.0
